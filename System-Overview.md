@@ -12,4 +12,3 @@ This system allows users to order food online easily.
 - Browse restaurants  
 - Order food  
 - Track delivery  
-[[Requirement Specification]]
